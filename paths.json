@@ -1,0 +1,7 @@
+{
+  "mappings": [
+    "/content/eds-universal-editor-demo/:/",
+    "/content/eds-universal-editor-demo/configuration:/.helix/config.json",
+    "/content/eds-universal-editor-demo/metadata:/metadata.json"
+  ]
+}
